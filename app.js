@@ -8,7 +8,7 @@ const HERO_SLIDES = [
     subPriceText: "5,000 ل.س / للقطعة",
     cartName: "إندومي أكواب (عرض 3)",
     cartPrice: 12000,
-    image: "صور1/اندومي علب.jpg"
+    image: "صور 1/اندومي علب.jpg"
   },
   {
     badge: "عرض خاص",
@@ -17,7 +17,7 @@ const HERO_SLIDES = [
     subPriceText: "28,000 ل.س / للقطعة",
     cartName: "زيت دوار الشمس 1 لتر (عرض 2)",
     cartPrice: 52000,
-    image: "صور1/زيت قلي.jpg"
+    image: "صور 1/زيت قلي.jpg"
   },
   {
     badge: "وفّر 15%",
@@ -26,47 +26,48 @@ const HERO_SLIDES = [
     subPriceText: "20.000 ل.س / للقطعة",
     cartName: " ريد بوول مشروب طاقة (عرض 3)",
     cartPrice: 50000,
-    image: "صور1/ريد بوول.jpg"
+    image: "صور 1/ريد بوول.jpg"
   }
 ];
 
 const DEALS_PRODUCTS = [
-  { name: "كيندر بوينو", badge: "3 بـ 12,000", price: 5000, priceLabel: "5,000 ل.س / القطعة", category: "offers", image:"صور1/كندر شوكولا.jpg" },
-  { name: "شيبس كرانش عائلي", badge: "عرض", price: 9000, priceLabel: "9,000 ل.س", category: "offers", image: "صور1/ليز.jpg" },
-  { name: "علكة نعناع", badge: "وفّر 15%", price: 4500, priceLabel: "4,500 ل.س / ظرف", category: "offers", image: "صور1/علك.jpg" },
-  { name: "نوتيلا 350 غ", badge: "تخفيض", price: 68000, priceLabel: "68,000 ل.س", category: "offers", image: "صور1/نوتيلا.jpg" }
+  { name: "كيندر بوينو", badge: "3 بـ 12,000", price: 5000, priceLabel: "5,000 ل.س / القطعة", category: "offers", image:"صور 1/كندر شوكولا.jpg" },
+  { name: "شيبس كرانش عائلي", badge: "عرض", price: 9000, priceLabel: "9,000 ل.س", category: "offers", image: "صور 1/ليز.jpg" },
+  { name: "علكة نعناع", badge: "وفّر 15%", price: 4500, priceLabel: "4,500 ل.س / ظرف", category: "offers", image: "صور 1/علك.jpg" },
+  { name: "نوتيلا 350 غ", badge: "تخفيض", price: 68000, priceLabel: "68,000 ل.س", category: "offers", image: "صور 1/نوتيلا.jpg" }
 ];
 
 const DRINKS_PRODUCTS = [
-  { name: "بيبسي 330 مل", badge: "عالمي", price: 6000, priceLabel: "6,000 ل.س", category: "drinks", image: "صور1/rro.jpg.jpg" },
-  { name: "كوكا كولا 1 لتر", badge: "عالمي", price: 12000, priceLabel: "12,000 ل.س", category: "drinks", image: "صور1/كوكاكولا.jpg" },
-  { name: "ريد بول مشروب طاقة", badge: "عالمي", price: 18000, priceLabel: "18,000 ل.س", category: "drinks", image: "صور1/ريد بوول.jpg" },
-  { name: "سفن اب 330 مل", badge: "", price: 6000, priceLabel: "6,000 ل.س", category: "drinks", image: "صور1/سفن اب.jpg" },
-  { name: "عصير راني برتقال", badge: "", price: 7500, priceLabel: "7,500 ل.س", category: "drinks", image: "صور1/عصير.jpg" },
-  { name:"قهوة سريعة التحضير", badge: "", price: 22000, priceLabel: "22,000 ل.س", category: "drinks", image: "صور1/قهوة.jpg" }
+  { name: "بيبسي 330 مل", badge: "عالمي", price: 6000, priceLabel: "6,000 ل.س", category: "drinks", image: "صور 1/rro.jpg.jpg" },
+  { name: "كوكا كولا 1 لتر", badge: "عالمي", price: 12000, priceLabel: "12,000 ل.س", category: "drinks", image: "صور 1/كوكاكولا.jpg" },
+  { name: "ريد بول مشروب طاقة", badge: "عالمي", price: 18000, priceLabel: "18,000 ل.س", category: "drinks", image: "صور 1/ريد بوول.jpg" },
+  { name: "سفن اب 330 مل", badge: "", price: 6000, priceLabel: "6,000 ل.س", category: "drinks", image: "صور 1/سفن اب.jpg" },
+  { name: "عصير راني برتقال", badge: "", price: 7500, priceLabel: "7,500 ل.س", category: "drinks", image: "صور 1/عصير.jpg" },
+  { name:"قهوة سريعة التحضير", badge: "", price: 22000, priceLabel: "22,000 ل.س", category: "drinks", image: "صور 1/قهوة.jpg" }
 ];
 
 const CLEANING_PRODUCTS = [
-  { name: "سائل جلي فيري 750 مل", badge: "أصلي", price: 28000, priceLabel: "28,000 ل.س", category: "cleaning", image: "صور1/سائل جلي.jpg" },
+  { name: "سائل جلي فيري 750 مل", badge: "أصلي", price: 28000, priceLabel: "28,000 ل.س", category: "cleaning", image: "صور 1/سائل جلي.jpg" },
  { name: "دروبوس بطعم الكولا", badge: "أصلي", price: 28000, priceLabel: "28,000 ل.س", category: "cleaning", image: "صور 1/دروبوس كولا.jpg" },
-  
+  { name:"زيت الزيتون", badge: "أصلي", price: 28000, priceLabel: "28,000 ل.س", category: "cleaning", image: "صور 1/زيت زيتون.jpg" },
+  { name:"فريز فريش", badge: "أصلي", price: 28000, priceLabel: "28,000 ل.س", category: "cleaning", image: "صور 1/فريز.jpg" },
 ];
 
 const FOOD_PRODUCTS = [
-  { name: "أرز كابوس 1 كغ", badge: "ممتاز", price: 24000, priceLabel: "24,000 ل.س", category: "food", image: "صور1/رز كابوس.jpg" },
-  { name: "فروج طازج", badge: "", price: 14000, priceLabel: "98,000 ل.س", category: "food", image: "صور1/فروج.jpg" },
-  { name: "زيت دوار الشمس 1 لتر", badge: "", price: 28000, priceLabel: "28,000 ل.س", category: "food", image: "صور1/زيت قلي.jpg" },
-  { name: "معكرونة إيطالية 400 غ", badge: "", price: 10000, priceLabel: "10,000 ل.س", category: "food", image: "صور1/معكرونة.jpg" },
-  { name: "علبة تونة قطعة واحدة", badge: "", price: 22000, priceLabel: "22,000 ل.س", category: "food", image: "صور1/طونا.jpg" }
+  { name: "أرز كابوس 1 كغ", badge: "ممتاز", price: 24000, priceLabel: "24,000 ل.س", category: "food", image: "صور 1/رز كابوس.jpg" },
+  { name: "فروج طازج", badge: "", price: 14000, priceLabel: "98,000 ل.س", category: "food", image: "صور 1/فروج.jpg" },
+  { name: "زيت دوار الشمس 1 لتر", badge: "", price: 28000, priceLabel: "28,000 ل.س", category: "food", image: "صور 1/زيت قلي.jpg" },
+  { name: "معكرونة إيطالية 400 غ", badge: "", price: 10000, priceLabel: "10,000 ل.س", category: "food", image: "صور 1/معكرونة.jpg" },
+  { name: "علبة تونة قطعة واحدة", badge: "", price: 22000, priceLabel: "22,000 ل.س", category: "food", image: "صور 1/طونا.jpg" }
   
 ];
 
 const INSTANT_PRODUCTS = [
-  { name: "اندومي خضار", badge: "الأكثر مبيعاً", price: 5000, priceLabel: "5,000 ل.س", category: "instant", image: "صور1/اندومي.jpg" },
-  { name: "نودلز كوري حار", badge: "حار", price: 15000, priceLabel: "15,000 ل.س", category: "instant", image: "صور1/نودلز.jpg" },
-  { name: "ماجي ", badge: "علب صغيرة", price: 6500, priceLabel: "6,500 ل.س", category: "instant", image: "صور1/ماجي.jpg" },
-  { name: "نشاء بودرة", badge: "", price: 11000, priceLabel: "11,000 ل.س", category: "instant", image: "صور1/نشاء.jpg" },
-  { name: "مخلل علب", badge: "جديد", price: 35000, priceLabel: "35,000 ل.س", category: "instant", image: "صور1/محلل.jpg" }
+  { name: "اندومي خضار", badge: "الأكثر مبيعاً", price: 5000, priceLabel: "5,000 ل.س", category: "instant", image: "صور 1/اندومي.jpg" },
+  { name: "نودلز كوري حار", badge: "حار", price: 15000, priceLabel: "15,000 ل.س", category: "instant", image: "صور 1/نودلز.jpg" },
+  { name: "ماجي ", badge: "علب صغيرة", price: 6500, priceLabel: "6,500 ل.س", category: "instant", image: "صور 1/ماجي.jpg" },
+  { name: "نشاء بودرة", badge: "", price: 11000, priceLabel: "11,000 ل.س", category: "instant", image: "صور 1/نشاء.jpg" },
+  { name: "مخلل علب", badge: "جديد", price: 35000, priceLabel: "35,000 ل.س", category: "instant", image: "صور 1/محلل.jpg" }
 ];
 
 let currentSlide = 0;
