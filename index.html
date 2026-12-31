@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>soper market ابو القاسم - تسوق أونلاين</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- شريط علوي للاتصال المباشر -->
+    <div class="top-header">
+        <div class="top-header-title">marketd.net</div>
+        <a href="tel:+963934260502" class="header-call-btn">
+            <i class="fa-solid fa-phone"></i> اتصال مباشر
+        </a>
+    </div>
+
+    <!-- الشعار -->
+    <div class="brand-bar">
+        <div class="brand-name">soper market ابو القاسم</div>
+        <div class="brand-icon"><i class="fa-solid fa-basket-shopping"></i></div>
+    </div>
+
+    <!-- بانر العرض الرئيسي -->
+    <section class="hero-section">
+        <div class="hero-banner" id="heroBanner"></div>
+        <div class="hero-dots" id="heroDots"></div>
+    </section>
+
+    <!-- شريط البحث -->
+    <div class="search-container">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="searchInput" placeholder="ابحث عن المنتجات..." oninput="filterProducts()">
+    </div>
+
+    <!-- أزرار التصنيفات -->
+    <div class="categories-row" id="categoriesRow">
+        <button type="button" class="cat-pill active" data-cat="all" onclick="selectCategory('all')">
+            <i class="fa-solid fa-border-all" style="color:#E65D25;"></i> الكل
+        </button>
+        <button type="button" class="cat-pill" data-cat="offers" onclick="selectCategory('offers')">
+            <i class="fa-solid fa-tag" style="color:#F59E0B;"></i> العروض
+        </button>
+        <button type="button" class="cat-pill" data-cat="drinks" onclick="selectCategory('drinks')">
+            <i class="fa-solid fa-bottle-water" style="color:#0EA5E9;"></i> المشروبات
+        </button>
+        <button type="button" class="cat-pill" data-cat="cleaning" onclick="selectCategory('cleaning')">
+            <i class="fa-solid fa-pump-soap" style="color:#10B981;"></i> مواد التنظيف
+        </button>
+        <button type="button" class="cat-pill" data-cat="food" onclick="selectCategory('food')">
+            <i class="fa-solid fa-utensils" style="color:#E65D25;"></i> المأكولات
+        </button>
+        <button type="button" class="cat-pill" data-cat="instant" onclick="selectCategory('instant')">
+            <i class="fa-solid fa-bolt" style="color:#EAB308;"></i> سريعة التحضير
+        </button>
+    </div>
+
+    <!-- عروض اليوم -->
+    <div class="section-block" id="block-offers">
+        <div class="section-header">
+            <div class="section-title">عروض اليوم <i class="fa-solid fa-fire" style="color:#E65D25;font-size:15px;"></i></div>
+            <button type="button" class="view-all" onclick="toggleShowAll('dealsList')">
+                عرض الكل <i class="fa-solid fa-chevron-left"></i>
+            </button>
+        </div>
+        <div class="products-scroll" id="dealsList"></div>
+    </div>
+
+    <!-- قسم المشروبات -->
+    <div class="section-block" id="block-drinks">
+        <div class="section-header">
+            <div class="section-title">المشروبات <i class="fa-solid fa-bottle-water" style="color:#0EA5E9;font-size:15px;"></i></div>
+            <button type="button" class="view-all" onclick="toggleShowAll('drinksList')">
+                عرض الكل <i class="fa-solid fa-chevron-left"></i>
+            </button>
+        </div>
+        <div class="products-scroll" id="drinksList"></div>
+    </div>
+
+    <!-- قسم مواد التنظيف -->
+    <div class="section-block" id="block-cleaning">
+        <div class="section-header">
+            <div class="section-title">مواد التنظيف <i class="fa-solid fa-pump-soap" style="color:#10B981;font-size:15px;"></i></div>
+            <button type="button" class="view-all" onclick="toggleShowAll('cleaningList')">
+                عرض الكل <i class="fa-solid fa-chevron-left"></i>
+            </button>
+        </div>
+        <div class="products-scroll" id="cleaningList"></div>
+    </div>
+
+    <!-- قسم المأكولات -->
+    <div class="section-block" id="block-food">
+        <div class="section-header">
+            <div class="section-title">المأكولات <i class="fa-solid fa-utensils" style="color:#E65D25;font-size:15px;"></i></div>
+            <button type="button" class="view-all" onclick="toggleShowAll('foodList')">
+                عرض الكل <i class="fa-solid fa-chevron-left"></i>
+            </button>
+        </div>
+        <div class="products-scroll" id="foodList"></div>
+    </div>
+
+    <!-- قسم الوجبات سريعة التحضير -->
+    <div class="section-block" id="block-instant">
+        <div class="section-header">
+            <div class="section-title">وجبات سريعة التحضير <i class="fa-solid fa-bolt" style="color:#EAB308;font-size:15px;"></i></div>
+            <button type="button" class="view-all" onclick="toggleShowAll('instantList')">
+                عرض الكل <i class="fa-solid fa-chevron-left"></i>
+            </button>
+        </div>
+        <div class="products-scroll" id="instantList"></div>
+    </div>
+
+    <!-- الشريط السفلي الثابت -->
+    <nav class="bottom-nav">
+        <button type="button" class="nav-item active" id="navHome" onclick="setActiveNav('home')">
+            <div class="nav-icon-wrap"><i class="fa-solid fa-house"></i></div>
+            <span>الرئيسية</span>
+        </button>
+        <button type="button" class="nav-item" id="navCats" onclick="setActiveNav('cats')">
+            <div class="nav-icon-wrap"><i class="fa-solid fa-border-all"></i></div>
+            <span>التصنيفات</span>
+        </button>
+        <button type="button" class="nav-item" id="navSearch" onclick="setActiveNav('search')">
+            <div class="nav-icon-wrap"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <span>البحث</span>
+        </button>
+        <button type="button" class="nav-item" id="navCart" onclick="openCart()">
+            <div class="nav-icon-wrap">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="cart-count-badge" id="cartBadge">0</span>
+            </div>
+            <span>السلة</span>
+        </button>
+        <button type="button" class="nav-item" id="navAccount" onclick="openAccount()">
+            <div class="nav-icon-wrap"><i class="fa-regular fa-user"></i></div>
+            <span>حسابي</span>
+        </button>
+    </nav>
+
+    <!-- نافذة السلة -->
+    <div class="modal-overlay" id="cartModal" onclick="closeModalOnBackdrop(event, 'cartModal')">
+        <div class="cart-sheet" onclick="event.stopPropagation()">
+            <div class="cart-header">
+                <h3>سلة المشتريات</h3>
+                <button type="button" class="modal-close" onclick="closeModal('cartModal')">&times;</button>
+            </div>
+            <div id="cartItemsContainer"></div>
+            <div class="customer-fields">
+                <input type="text" id="customerName" placeholder="الاسم (اختياري)">
+                <input type="text" id="customerAddress" placeholder="العنوان / الحي (اختياري)">
+            </div>
+            <div class="cart-total">
+                <span>المجموع الكلي:</span>
+                <span id="cartTotalPrice">0 ل.س</span>
+            </div>
+            <button type="button" class="whatsapp-checkout-btn" onclick="sendWhatsApp()">
+                <i class="fa-brands fa-whatsapp"></i> إرسال السلة عبر الواتساب
+            </button>
+            <a href="tel:+963934260502" class="call-checkout-btn">
+                <i class="fa-solid fa-phone"></i> اتصال هاتفي مباشر لتأكيد الطلب
+            </a>
+        </div>
+    </div>
+
+    <!-- نافذة الحساب والتواصل -->
+    <div class="modal-overlay" id="accountModal" onclick="closeModalOnBackdrop(event, 'accountModal')">
+        <div class="cart-sheet" onclick="event.stopPropagation()">
+            <div class="cart-header">
+                <h3>حسابي والتواصل</h3>
+                <button type="button" class="modal-close" onclick="closeModal('accountModal')">&times;</button>
+            </div>
+            <p class="account-note">للطلبات السريعة أو الاستفسار عن التوصيل:</p>
+            <button type="button" class="whatsapp-checkout-btn" onclick="sendDirectWhatsApp()">
+                <i class="fa-brands fa-whatsapp"></i> محادثة واتساب مباشرة
+            </button>
+            <a href="tel:+963934260502" class="call-checkout-btn">
+                <i class="fa-solid fa-phone"></i> اتصال مباشر: +963 9000000000
+            </a>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
