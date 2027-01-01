@@ -8,6 +8,9 @@ const HERO_SLIDES = [
     subPriceText: "5,000 ل.س / للقطعة",
     cartName: "إندومي أكواب (عرض 3)",
     cartPrice: 12000,
+    unitPrice: 5000,
+    offerQty: 3,
+    offerPrice: 12000,
     image: "صور 1/اندومي علب.jpg"
   },
   {
@@ -17,6 +20,9 @@ const HERO_SLIDES = [
     subPriceText: "28,000 ل.س / للقطعة",
     cartName: "زيت دوار الشمس 1 لتر (عرض 2)",
     cartPrice: 52000,
+    unitPrice: 28000,
+    offerQty: 2,
+    offerPrice: 52000,
     image: "صور 1/زيت قلي.jpg"
   },
   {
@@ -26,15 +32,53 @@ const HERO_SLIDES = [
     subPriceText: "20.000 ل.س / للقطعة",
     cartName: " ريد بوول مشروب طاقة (عرض 3)",
     cartPrice: 50000,
+    unitPrice: 20000,
+    offerQty: 3,
+    offerPrice: 50000,
     image: "صور 1/ريد بوول.jpg"
   }
 ];
 
 const DEALS_PRODUCTS = [
-  { name: "كيندر بوينو", badge: "3 بـ 12,000", price: 5000, priceLabel: "5,000 ل.س / القطعة", category: "offers", image:"صور 1/كندر شوكولا.jpg" },
-  { name: "شيبس كرانش عائلي", badge: "عرض", price: 9000, priceLabel: "9,000 ل.س", category: "offers", image: "صور 1/ليز.jpg" },
-  { name: "علكة نعناع", badge: "وفّر 15%", price: 4500, priceLabel: "4,500 ل.س / ظرف", category: "offers", image: "صور 1/علك.jpg" },
-  { name: "نوتيلا 350 غ", badge: "تخفيض", price: 68000, priceLabel: "68,000 ل.س", category: "offers", image: "صور 1/نوتيلا.jpg" }
+  {
+    id: "kinder-bueno",
+    name: "كيندر بوينو",
+    badge: "3 بـ 12,000",
+    price: 5000,
+    offerQty: 3,
+    offerPrice: 12000,
+    priceLabel: "5,000 ل.س / القطعة",
+    category: "offers",
+    image: "صور 1/كندر شوكولا.jpg"
+  },
+  {
+    id: "lays-family",
+    name: "شيبس كرانش عائلي",
+    badge: "عرض",
+    price: 9000,
+    priceLabel: "9,000 ل.س",
+    category: "offers",
+    image: "صور 1/ليز.jpg"
+  },
+  {
+    id: "mint-gum",
+    name: "علكة نعناع",
+    badge: "وفّر 15%",
+    price: 4500,
+    discountPercent: 15,
+    priceLabel: "4,500 ل.س / ظرف",
+    category: "offers",
+    image: "صور 1/علك.jpg"
+  },
+  {
+    id: "nutella-350",
+    name: "نوتيلا 350 غ",
+    badge: "تخفيض",
+    price: 68000,
+    priceLabel: "68,000 ل.س",
+    category: "offers",
+    image: "صور 1/نوتيلا.jpg"
+  }
 ];
 
 const DRINKS_PRODUCTS = [
@@ -42,15 +86,15 @@ const DRINKS_PRODUCTS = [
   { name: "كوكا كولا 1 لتر", badge: "عالمي", price: 12000, priceLabel: "12,000 ل.س", category: "drinks", image: "صور 1/كوكاكولا.jpg" },
   { name: "ريد بول مشروب طاقة", badge: "عالمي", price: 18000, priceLabel: "18,000 ل.س", category: "drinks", image: "صور 1/ريد بوول.jpg" },
   { name: "سفن اب 330 مل", badge: "", price: 6000, priceLabel: "6,000 ل.س", category: "drinks", image: "صور 1/سفن اب.jpg" },
-  { name: "عصير راني برتقال", badge: "", price: 7500, priceLabel: "7,500 ل.س", category: "drinks", image: "صور 1/عصير.jpg" },
-  { name:"قهوة سريعة التحضير", badge: "", price: 22000, priceLabel: "22,000 ل.س", category: "drinks", image: "صور 1/قهوة.jpg" }
+  { name: "قهوة سريعة التحضير", badge: "", price: 22000, priceLabel: "22,000 ل.س", category: "drinks", image: "صور 1/قهوة.jpg" },
+  { name: "عصير راني برتقال", badge: "", price: 7500, priceLabel: "7,500 ل.س", category: "drinks", image: "صور 1/عصير.jpg" }
 ];
 
 const CLEANING_PRODUCTS = [
   { name: "سائل جلي فيري 750 مل", badge: "أصلي", price: 28000, priceLabel: "28,000 ل.س", category: "cleaning", image: "صور 1/سائل جلي.jpg" },
- { name: "دروبوس بطعم الكولا", badge: "أصلي", price: 28000, priceLabel: "28,000 ل.س", category: "cleaning", image: "صور 1/دروبوس كولا.jpg" },
-  { name:"زيت الزيتون", badge: "أصلي", price: 28000, priceLabel: "28,000 ل.س", category: "cleaning", image: "صور 1/زيت زيتون.jpg" },
-  { name:"فريز فريش", badge: "أصلي", price: 28000, priceLabel: "28,000 ل.س", category: "cleaning", image: "صور 1/فريز.jpg" },
+  { name: "دروبوس بطعم الكولا", badge: "أصلي", price: 28000, priceLabel: "28,000 ل.س", category: "cleaning", image: "صور 1/دروبوس كولا.jpg" },
+  { name: "زيت الزيتون", badge: "أصلي", price: 28000, priceLabel: "28,000 ل.س", category: "cleaning", image: "صور 1/زيت زيتون.jpg" },
+  { name: "فريز فريش", badge: "أصلي", price: 28000, priceLabel: "28,000 ل.س", category: "cleaning", image: "صور 1/فريز.jpg" }
 ];
 
 const FOOD_PRODUCTS = [
@@ -59,7 +103,6 @@ const FOOD_PRODUCTS = [
   { name: "زيت دوار الشمس 1 لتر", badge: "", price: 28000, priceLabel: "28,000 ل.س", category: "food", image: "صور 1/زيت قلي.jpg" },
   { name: "معكرونة إيطالية 400 غ", badge: "", price: 10000, priceLabel: "10,000 ل.س", category: "food", image: "صور 1/معكرونة.jpg" },
   { name: "علبة تونة قطعة واحدة", badge: "", price: 22000, priceLabel: "22,000 ل.س", category: "food", image: "صور 1/طونا.jpg" }
-  
 ];
 
 const INSTANT_PRODUCTS = [
@@ -67,15 +110,52 @@ const INSTANT_PRODUCTS = [
   { name: "نودلز كوري حار", badge: "حار", price: 15000, priceLabel: "15,000 ل.س", category: "instant", image: "صور 1/نودلز.jpg" },
   { name: "ماجي ", badge: "علب صغيرة", price: 6500, priceLabel: "6,500 ل.س", category: "instant", image: "صور 1/ماجي.jpg" },
   { name: "نشاء بودرة", badge: "", price: 11000, priceLabel: "11,000 ل.س", category: "instant", image: "صور 1/نشاء.jpg" },
-  { name: "مخلل علب", badge: "جديد", price: 35000, priceLabel: "35,000 ل.س", category: "instant", image: "صور 1/محلل.jpg" }
+  { name:"مخلل علب", badge: "", price: 11000, priceLabel: "22,000 ل.س", category: "instant", image: "صور 1/محلل.jpg" },
 ];
+function buildProductCatalog() {
+  const map = new Map();
+
+  const register = (item, fallbackUnitPrice) => {
+    const key = item.name.trim();
+    const basePrice = typeof fallbackUnitPrice === "number" ? fallbackUnitPrice : item.price;
+    const existing = map.get(key) || { name: key, price: basePrice };
+
+    map.set(key, {
+      name: key,
+      price: typeof basePrice === "number" ? basePrice : existing.price,
+      offerQty: item.offerQty ?? existing.offerQty ?? null,
+      offerPrice: item.offerPrice ?? existing.offerPrice ?? null,
+      discountPercent: item.discountPercent ?? existing.discountPercent ?? null
+    });
+  };
+
+  HERO_SLIDES.forEach((slide) => {
+    register(
+      {
+        name: slide.cartName,
+        price: slide.unitPrice ?? slide.cartPrice,
+        offerQty: slide.offerQty ?? null,
+        offerPrice: slide.offerPrice ?? null
+      },
+      slide.unitPrice ?? slide.cartPrice
+    );
+  });
+
+  [DEALS_PRODUCTS, DRINKS_PRODUCTS, CLEANING_PRODUCTS, FOOD_PRODUCTS, INSTANT_PRODUCTS].forEach((list) => {
+    list.forEach((item) => register(item, item.price));
+  });
+
+  return map;
+}
+
+const PRODUCT_CATALOG = buildProductCatalog();
 
 let currentSlide = 0;
 let activeCategory = "all";
 let cart = [];
 
 function formatSYP(amount) {
-  return amount.toLocaleString("en-US") + " ل.س";
+  return Math.round(amount).toLocaleString("en-US") + " ل.س";
 }
 
 function escapeAttr(value) {
@@ -83,6 +163,30 @@ function escapeAttr(value) {
     .replace(/&/g, "&amp;")
     .replace(/'/g, "&#39;")
     .replace(/"/g, "&quot;");
+}
+
+function calculateCartItemPricing(item) {
+  const qty = Math.max(0, Number(item.qty) || 0);
+  const meta = PRODUCT_CATALOG.get(item.name.trim());
+  const unitPrice = meta && typeof meta.price === "number" ? meta.price : Number(item.price) || 0;
+
+  let total = 0;
+  let note = "";
+
+  if (meta && meta.offerQty && meta.offerPrice && qty >= meta.offerQty) {
+    const bundles = Math.floor(qty / meta.offerQty);
+    const remainder = qty % meta.offerQty;
+    total = bundles * meta.offerPrice + remainder * unitPrice;
+    note = remainder > 0 ? `عرض ${bundles}×${meta.offerQty} + ${remainder} قطعة` : `عرض ${bundles}×${meta.offerQty}`;
+  } else if (meta && meta.discountPercent) {
+    const discountedUnit = unitPrice * (1 - meta.discountPercent / 100);
+    total = discountedUnit * qty;
+    note = `خصم ${meta.discountPercent}%`;
+  } else {
+    total = unitPrice * qty;
+  }
+
+  return { unitPrice, total, note };
 }
 
 function renderHero() {
@@ -100,7 +204,7 @@ function renderHero() {
       <div class="hero-title">${slide.title}</div>
       <div class="hero-price">${slide.priceText}</div>
       <div class="hero-subprice">${slide.subPriceText}</div>
-      <button type="button" class="order-now-btn" onclick="addToCart('${escapeAttr(slide.cartName)}', ${slide.cartPrice})">
+      <button type="button" class="order-now-btn" onclick="addToCart('${escapeAttr(slide.cartName)}', ${slide.unitPrice ?? slide.cartPrice})">
         اطلب الآن <i class="fa-solid fa-arrow-left"></i>
       </button>
     </div>
@@ -220,13 +324,15 @@ function updateCartUI() {
   let total = 0;
   container.innerHTML = cart
     .map((item, idx) => {
-      const subTotal = item.price * item.qty;
-      total += subTotal;
+      const pricing = calculateCartItemPricing(item);
+      total += pricing.total;
+      const noteText = pricing.note ? ` (${pricing.note})` : "";
+
       return `
         <div class="cart-item">
           <div>
             <div style="font-weight:700;font-size:14px;">${item.name}</div>
-            <div style="font-size:12px;color:#666;">${formatSYP(item.price)} × ${item.qty} = <b>${formatSYP(subTotal)}</b></div>
+            <div style="font-size:12px;color:#666;">${formatSYP(pricing.unitPrice)} × ${item.qty}${noteText} = <b>${formatSYP(pricing.total)}</b></div>
           </div>
           <div class="qty-controls">
             <button type="button" class="qty-btn" onclick="changeQty(${idx}, -1)">-</button>
@@ -305,20 +411,23 @@ function sendWhatsApp() {
   const name = nameEl ? nameEl.value.trim() : "";
   const address = addressEl ? addressEl.value.trim() : "";
 
-  let message = "مرحباً، أود إرسال سلة الطلب التالية من soper market ابو القاسم:%0A";
-  if (name) message += `الاسم: ${encodeURIComponent(name)}%0A`;
-  if (address) message += `العنوان: ${encodeURIComponent(address)}%0A`;
-  message += "%0A";
+  const lines = ["مرحباً، أود إرسال سلة الطلب التالية من soper market ابو القاسم:"];
+  if (name) lines.push(`الاسم: ${name}`);
+  if (address) lines.push(`العنوان: ${address}`);
+  lines.push("");
 
   let total = 0;
   cart.forEach((item) => {
-    const sub = item.price * item.qty;
-    total += sub;
-    message += `• ${encodeURIComponent(item.name)} (${item.qty}) - ${encodeURIComponent(formatSYP(sub))}%0A`;
+    const pricing = calculateCartItemPricing(item);
+    total += pricing.total;
+    const noteText = pricing.note ? ` [${pricing.note}]` : "";
+    lines.push(`• ${item.name} (${item.qty})${noteText} - ${formatSYP(pricing.total)}`);
   });
-  message += `%0A*المجموع الكلي: ${encodeURIComponent(formatSYP(total))}*`;
 
-  window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${message}`, "_blank");
+  lines.push("", `*المجموع الكلي: ${formatSYP(total)}*`);
+
+  const encoded = encodeURIComponent(lines.join("\n"));
+  window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encoded}`, "_blank");
 }
 
 function sendDirectWhatsApp() {
